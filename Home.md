@@ -14,6 +14,12 @@ VPS knowledge, evidence-backed reviews and explainable plan recommendations
 - Beginner guides on choosing a VPS
 - Regularly updated plan and pricing notes
 
+## Guides & References
+
+- **[VPSTab - VPS Knowledge & Plan Explorer FAQ](FAQ)** — This FAQ answers common questions about using VPSTab to research virtual private server (VPS) hosting, analyze
+- **[VPSTab - VPS Knowledge & Plan Explorer — Glossary](Glossary)** — This glossary standardizes definitions for common terminology used across the VPSTab wiki, designed to remove 
+- **[VPSTab - VPS Knowledge & Plan Explorer — Tools & Use Cases](Tools)** — VPSTab provides technical tools, performance data, and systematic analysis to help developers and business own
+
 ## Technical Articles
 
 ### [VPS Hosting Plans: Which Specs Matter and Which Do Not](https://github.com/niceyayale/vpstab-web/wiki/vps-hosting-plans-which-specs-matter-and-which-do-not)
